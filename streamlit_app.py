@@ -7,11 +7,10 @@ import os
 import re
 
 # API Anahtarlarını Streamlit Secrets üzerinden alıyoruz
-GROQ_API_KEY = st.secrets["GROQ_API_KEY"]TAVILY_API_KEY = st.secrets["TAVILY_API_KEY"]
-
+GROQ_API_KEY = st.secrets["GROQ_API_KEY"].                 
 groq_istenci = Groq(api_key=GROQ_API_KEY)
 tavily_istenci = TavilyClient(api_key=TAVILY_API_KEY)
-
+TAVILY_API_KEY = st.secrets["TAVILY_API_KEY"]
 st.set_page_config(page_title="Mega Yapay Zeka İstasyonu", page_icon="🚀", layout="wide")
 
 # Hafıza Kurulumu
