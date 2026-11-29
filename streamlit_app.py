@@ -217,4 +217,4 @@ if soru_girdisi := st.chat_input("Mesajınızı buraya yazın..."):
                 st.audio("cevap.mp3", format="audio/mp3")
                 
             except Exception as e:
-                  st.warning(f"⚠️ Bir hata oluştu: {e}")
+                st.warning(f"⚠️ Bir hata oluştu: {e}")
