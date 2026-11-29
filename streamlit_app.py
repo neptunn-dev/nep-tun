@@ -1,3 +1,4 @@
+
 import asyncio
 import streamlit as st
 from groq import Groq
@@ -215,5 +216,5 @@ if soru_girdisi := st.chat_input("Mesajınızı buraya yazın..."):
                 tts.save("cevap.mp3")
                 st.audio("cevap.mp3", format="audio/mp3")
                 
-                except Exception as e:
-            st.warning(f"⚠️ Bir hata oluştu: {e}")
+            except Exception as e:
+                  st.warning(f"⚠️ Bir hata oluştu: {e}")
