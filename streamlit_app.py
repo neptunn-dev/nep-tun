@@ -194,7 +194,7 @@ if soru_girdisi := st.chat_input("Mesajınızı buraya yazın..."):
             
         try:
             cevap = groq_istenci.chat.completions.create(
-                model="llama-3.1-8b-instant",
+                model="llama-3.3-70b-versatile",
                 messages=gonderilecek_mesajlar,
                 temperature=0.3
             )
